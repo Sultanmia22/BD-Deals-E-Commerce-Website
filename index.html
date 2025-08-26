@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deshi Deals</title>
+    <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon" />
+    <!-- tailwind and daisy ui cdn -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-[#F8F8F8]">
+    <header
+      class="bg-gradient-to-t from-[#F6DDEA] to-[#FFFFFF] max-h-[934px] mb-56"
+    >
+      <nav class="logo flex justify-center items-center shadow py-3">
+        <img class="w-12" src="./assets/logo.png" alt="" />
+        <div>
+          <h2 class="text-pink-500 text-xl">
+            Deshi <span class="font-bold">Deals</span>
+          </h2>
+          <p class="text-gray-500">Cheap Price , Best Quality</p>
+        </div>
+      </nav>
+
+      <!-- banner section -->
+      <div class="banner text-center mt-32">
+        <h1 class="text-6xl font-bold">
+          Purchase TK 200 or above & get <br />
+          <span class="text-[#E527B2]">20% off</span>
+        </h1>
+        <div
+          class="flex md:flex-row flex-col justify-center items-center gap-12 mt-12"
+        >
+          <p>Use Promo Code</p>
+          <button class="btn btn-secondary w-[241px]">SELL200</button>
+        </div>
+        <img class="mx-auto" src="./assets/hero-bg.png" alt="" />
+      </div>
+    </header>
+
+    <main class="bg-[#F8F8F8]">
+      <section
+        id="product_container"
+        class="w-11/12 mx-auto grid grid-cols-12 gap-8"
+      >
+        <!--** kitchen part **-->
+        <section id="product_box" class=" col-span-9">
+          <div class="kitchen">
+            <h2 class="text-3xl font-bold mb-5">Kitchenware</h2>
+            <div class="kitchen_item grid grid-cols-3 gap-5">
+              <!--! product card-01 -->
+              <div class="card bg-base-100 shadow-sm">
+                <figure class="bg-gray-200 m-5">
+                  <img
+                    src="./assets/kitchen-1.png"
+                    alt="Shoes"
+                    class="rounded-xl py-5"
+                  />
+                </figure>
+                <div class="card-body items-center text-center">
+                  <p>⭐⭐⭐⭐⭐</p>
+                  <h2 id="card_title_1" class="card-title">K. Accessories</h2>
+                  <p class="text-gray-500"><span id="card_price_1">39.00</span>TK</p>
+                  <div class="card-actions">
+                    <button id="cart_btn_1" class="btn bg-pink-500 w-full text-white cart_btn">
+                      Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!--! product card-02 -->
+              <div class="card bg-base-100 shadow-sm">
+                <figure class="bg-gray-200 m-5">
+                  <img
+                    src="./assets/kitchen-2.png"
+                    alt="Shoes"
+                    class="rounded-xl py-5"
+                  />
+                </figure>
+                <div class="card-body items-center text-center">
+                  <p>⭐⭐⭐⭐⭐</p>
+                  <h2 class="card-title">K. Accessories</h2>
+                  <p class="text-gray-500"><spanTK>25.00 </spanTK></p>
+                  <div class="card-actions">
+                    <button class="btn bg-pink-500 w-full text-white cart_btn">
+                      Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!--! product card-03 -->
+              <div class="card bg-base-100 shadow-sm">
+                <figure class="bg-gray-200 m-5">
+                  <img
+                    src="./assets/kitchen-3.png"
+                    alt="Shoes"
+                    class="rounded-xl py-5"
+                  />
+                </figure>
+                <div class="card-body items-center text-center">
+                  <p>⭐⭐⭐⭐⭐</p>
+                  <h2 class="card-title">Home Cooker</h2>
+                  <p class="text-gray-500"><span>49.00</span>TK</p>
+                  <div class="card-actions">
+                    <button class="btn bg-pink-500 w-full text-white cart_btn">
+                      Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!--*** Sportswear part **-->
+          <div class="Sportswear mt-7">
+            <h2 class="text-3xl font-bold mb-5">Sportswear</h2>
+            <div class="Sportswear_item grid grid-cols-3 gap-5">
+              <!--! product card-01 -->
+              <div class="card bg-base-100 shadow-sm">
+                <figure class="bg-gray-200 m-5">
+                  <img
+                    src="./assets/sports-1.png"
+                    alt="Shoes"
+                    class="rounded-xl py-5"
+                  />
+                </figure>
+                <div class="card-body items-center text-center">
+                  <p>⭐⭐⭐⭐⭐</p>
+                  <h2 class="card-title">Sports Back Cap</h2>
+                  <p class="text-gray-500"><span>49.00</span>TK</p>
+                  <div class="card-actions">
+                    <button class="btn bg-pink-500 w-full text-white cart_btn">
+                      Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!--! product card-02 -->
+              <div class="card bg-base-100 shadow-sm">
+                <figure class="bg-gray-200 m-5">
+                  <img
+                    src="./assets/sports-2.png"
+                    alt="Shoes"
+                    class="rounded-xl py-5"
+                  />
+                </figure>
+                <div class="card-body items-center text-center">
+                  <p>⭐⭐⭐⭐⭐</p>
+                  <h2 class="card-title">Full Jersey Set</h2>
+                  <p class="text-gray-500"><span>69.00</span>TK</p>
+                  <div class="card-actions">
+                    <button class="btn bg-pink-500 w-full text-white cart_btn">
+                      Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!--! product card-03 -->
+              <div class="card bg-base-100 shadow-sm">
+                <figure class="bg-gray-200 m-5">
+                  <img
+                    src="./assets/sports-3.png"
+                    alt="Shoes"
+                    class="rounded-xl py-5"
+                  />
+                </figure>
+                <div class="card-body items-center text-center">
+                  <p>⭐⭐⭐⭐⭐</p>
+                  <h2 class="card-title">Sports cates</h2>
+                  <p class="text-gray-500"><span>159.00</span>TK</p>
+                  <div class="card-actions">
+                    <button class="btn bg-pink-500 w-full text-white cart_btn">
+                      Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!--** Furniture part **-->
+          <div class="Furniture mt-7">
+            <h2 class="text-3xl font-bold mb-5">Furniture</h2>
+            <div class="Furniture_item grid grid-cols-3 gap-5">
+              <!--! product card-01 -->
+              <div class="card bg-base-100 shadow-sm">
+                <figure class="bg-gray-200 m-5">
+                  <img
+                    src="./assets/furniture-1.png"
+                    alt="Shoes"
+                    class="rounded-xl py-5"
+                  />
+                </figure>
+                <div class="card-body items-center text-center">
+                  <p>⭐⭐⭐⭐⭐</p>
+                  <h2 class="card-title">Single Relax Chair</h2>
+                  <p class="text-gray-500"><span>185.00</span>TK</p>
+                  <div class="card-actions">
+                    <button class="btn bg-pink-500 w-full text-white cart_btn">
+                      Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!--! product card-02 -->
+              <div class="card bg-base-100 shadow-sm">
+                <figure class="bg-gray-200 m-5">
+                  <img
+                    src="./assets/furniture-2.png"
+                    alt="Shoes"
+                    class="rounded-xl py-5"
+                  />
+                </figure>
+                <div class="card-body items-center text-center">
+                  <p>⭐⭐⭐⭐⭐</p>
+                  <h2 class="card-title">Children play</h2>
+                  <p class="text-gray-500"><span>299.00</span>TK</p>
+                  <div class="card-actions">
+                    <button class="btn bg-pink-500 w-full text-white cart_btn">
+                      Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!--! product card-03 -->
+              <div class="card bg-base-100 shadow-sm">
+                <figure class="bg-gray-200 m-5">
+                  <img
+                    src="./assets/furniture-3.png"
+                    alt="Shoes"
+                    class="rounded-xl py-5"
+                  />
+                </figure>
+                <div class="card-body items-center text-center">
+                  <p>⭐⭐⭐⭐⭐</p>
+                  <h2 class="card-title">Flexible Sofa</h2>
+                  <p class="text-gray-500"><span>339.00</span>TK</p>
+                  <div class="card-actions">
+                    <button class="btn bg-pink-500 w-full text-white cart_btn">
+                      Add to Cart
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <aside id="cart_box" class="col-span-3">
+          <div class="bg-white">
+            <h2>Have coupon?</h2>
+            <div class="join">
+              <input class="input join-item" placeholder="Email" />
+              <button class="btn join-item rounded-r-sm bg-[#E527B2]">Apply</button>
+            </div>
+          </div>
+
+          <div class="cart_box bg-white mt-5 p-4">
+            
+            <div class="space-y-4" id="cart_container">
+               
+            </div>
+            <div class="border-y-1 py-4 mt-4 border-gray-200">
+                    <h2>Total Price: <span id="total_price">0</span> TK</h2>
+                    <h2>Total Quantity: <span id="">0</span> Items</h2> 
+                    <button class="btn bg-pink-500 text-white btn-block rounded-lg mt-4">Make Purchase</button>
+            </div>
+          </div>
+        </aside>
+      </section>
+    </main>
+    <script src="script/script.js"></script>
+  </body>
+</html>
